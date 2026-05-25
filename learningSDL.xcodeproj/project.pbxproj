@@ -6,7 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E76268752EB5274C005DE887 /* SDL3.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E76268742EB5274C005DE887 /* SDL3.xcframework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
+		E76268722EB5209C005DE887 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E77E9C0C2EB3A23100FC0AA3 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -19,6 +33,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		E76268742EB5274C005DE887 /* SDL3.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = SDL3.xcframework; sourceTree = "<group>"; };
 		E77E9C0E2EB3A23100FC0AA3 /* learningSDL */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = learningSDL; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -35,6 +50,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E76268752EB5274C005DE887 /* SDL3.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,6 +60,7 @@
 		E77E9C052EB3A23100FC0AA3 = {
 			isa = PBXGroup;
 			children = (
+				E76268742EB5274C005DE887 /* SDL3.xcframework */,
 				E77E9C102EB3A23100FC0AA3 /* learningSDL */,
 				E77E9C0F2EB3A23100FC0AA3 /* Products */,
 			);
@@ -67,6 +84,7 @@
 				E77E9C0A2EB3A23100FC0AA3 /* Sources */,
 				E77E9C0B2EB3A23100FC0AA3 /* Frameworks */,
 				E77E9C0C2EB3A23100FC0AA3 /* CopyFiles */,
+				E76268722EB5209C005DE887 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -244,7 +262,11 @@
 		E77E9C162EB3A23100FC0AA3 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
+				"HEADER_SEARCH_PATHS[arch=*]" = /opt/homebrew/include;
+				"LIBRARY_SEARCH_PATHS[arch=*]" = /opt/homebrew/lib;
+				LINK_WITH_STANDARD_LIBRARIES = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -252,7 +274,11 @@
 		E77E9C172EB3A23100FC0AA3 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
+				"HEADER_SEARCH_PATHS[arch=*]" = /opt/homebrew/include;
+				"LIBRARY_SEARCH_PATHS[arch=*]" = /opt/homebrew/lib;
+				LINK_WITH_STANDARD_LIBRARIES = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;

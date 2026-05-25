@@ -5,26 +5,7 @@
 //  Created by sandhya on 30/10/25.
 //
 
-//#include <iostream>
-//#include <SDL3/SDL.h>
-//
-//int main(int argc, char* argv[])
-//{
-//    // Initialize SDL (using video subsystem for demonstration)
-//    if (!SDL_Init(SDL_INIT_VIDEO)) {
-//        std::cerr << "SDL could not initialize! SDL_Error: "
-//                  << SDL_GetError() << std::endl;
-//        return 1;
-//    }
-//    
-//    std::cout << "SDL initialized SDL_Version: "
-//              << SDL_GetVersion() << std::endl;
-//    
-//    SDL_Delay(30000);
-//
-//    SDL_Quit();
-//    return 0;
-//}
+
 
 #include <SDL3/SDL.h>
 #include <iostream>
